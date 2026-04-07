@@ -1,7 +1,5 @@
 # 🍽️ RestoFlow - Sistema de Gestión Gastronómica
 
-**Tags:** #dsw #tp #propuesta
-**Status:** draft
 **Integrantes:** Donato Cataldi, Gaspar Vada, Tomas Curti.
 
 ---
