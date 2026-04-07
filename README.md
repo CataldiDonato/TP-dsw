@@ -2,7 +2,7 @@
 
 **Tags:** #dsw #tp #propuesta
 **Status:** draft
-**Integrantes:** [Nombre 1], [Nombre 2], [Nombre 3]
+**Integrantes:** Donato Cataldi, Gaspar Vada, Tomas Curti.
 
 ---
 
