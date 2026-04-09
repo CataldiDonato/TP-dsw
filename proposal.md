@@ -28,6 +28,7 @@ classDiagram
         +numero: int
         +capacidad: int
         +estado: enum
+        +reserva()
     }
     class Sector {
         +id: int
