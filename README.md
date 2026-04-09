@@ -1,8 +1,6 @@
 # 🍽️ RestoFlow - Sistema de Gestión Gastronómica
 
-**Tags:** #dsw #tp #propuesta
-**Status:** draft
-**Integrantes:** [Nombre 1], [Nombre 2], [Nombre 3]
+**Integrantes:** Donato Cataldi, Gaspar Vada, Tomas Curti.
 
 ---
 
@@ -56,22 +54,3 @@ El núcleo del sistema y su mayor regla de negocio radica en la **máquina de es
 *   **Epic 3: Cierre y Facturación (Cajero)**
     *   El cliente pide la cuenta. El Cajero visualiza la mesa activa (creada en Epic 1 y procesada en Epic 2), aplica un Método de Pago y confirma el cobro. 
     *   *Regla de Negocio:* Al cobrar, el sistema cambia la Comanda a *"Pagada"*, suma el monto a la caja diaria y **libera automáticamente la Mesa**, volviendo su estado a *"Libre"* para que un Mozo pueda volver a utilizarla.
-
----
-
-## 5. Requisitos Técnicos (Stack Propuesto)
-
-*   **Frontend:**
-    *   Framework: [Ej: React.js / Angular / Vue.js] - *Agnóstico del Backend.*
-    *   Estilos: [Ej: Tailwind CSS / Bootstrap / Material UI] siguiendo metodología Mobile-First.
-    *   Comunicación: Fetch API / Axios consumiendo la API REST.
-*   **Backend:**
-    *   Entorno: Node.js con [Ej: Express / Fastify / NestJS].
-    *   Arquitectura: Separación por capas (Routers, Controllers, Services, Repositories).
-    *   Base de Datos: [Ej: PostgreSQL / MySQL / MongoDB] (No embebida).
-    *   ORM/ODM: [Ej: Prisma / Sequelize / Mongoose] para el mapeo de datos.
-    *   Autenticación: JWT (JSON Web Tokens) para proteger rutas según el Rol del usuario.
-*   **Gestión y Testing:**
-    *   Repositorio: GitHub / GitLab.
-    *   Testing Unitario e Integración: [Ej: Jest / Mocha / Cypress para E2E].
-    *   Variables de entorno: Gestión mediante archivos `.env`.
