@@ -16,9 +16,9 @@ El sistema permitirá gestionar el ciclo de vida completo de una venta presencia
 ---
 
 ## 2. Roles y Niveles de Acceso
-El sistema contará con 3 roles principales, cumpliendo con el requisito de múltiples niveles de acceso para la Aprobación Directa:
+El sistema contará con 3 roles principales, cumpliendo con el requisito de múltiples niveles de acceso para la Aprobación Directa:  
 
-1. **Administrador / Cajero:** Gestiona el menú (ABM de platos y categorías), visualiza el estado general del salón, histórico de ventas y realiza el cobro de las mesas.
+1. **Administrador / Cajero :** Gestiona el menú (ABM de platos y categorías), visualiza el estado general del salón, histórico de ventas y realiza el cobro de las mesas.
 2. **Mozo (Salón):** Encargado de abrir mesas, cargar los pedidos de los clientes y verificar cuándo los platos están listos para ser retirados de la barra.
 3. **Cocinero (Cocina):** Visualiza únicamente los pedidos entrantes (KDS - Kitchen Display System) para prepararlos y notificar su finalización.
 
@@ -27,7 +27,7 @@ El sistema contará con 3 roles principales, cumpliendo con el requisito de múl
 ## 3. Requisitos Funcionales y Distribución (3 Integrantes)
 Para cumplir con las métricas exigidas por la cátedra para 3 alumnos, el sistema se compone de las siguientes entidades y listados:
 
-### CRUDs Simples (Mínimo 3)
+### CRUDs Simp  les (Mínimo 3)
 1. **Categorías de Menú** (Ej: Entradas, Principales, Bebidas).
 2. **Mesas** (Número, Capacidad).
 3. **Métodos de Pago** (Efectivo, Tarjeta, Transferencia).
